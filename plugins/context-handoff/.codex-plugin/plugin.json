@@ -1,0 +1,40 @@
+{
+  "name": "context-handoff",
+  "version": "0.1.0",
+  "description": "Generate structured handoff summaries so long Codex sessions can continue in a new thread.",
+  "author": {
+    "name": "jgfjvc9-tech",
+    "url": "https://github.com/jgfjvc9-tech"
+  },
+  "homepage": "https://github.com/jgfjvc9-tech/context-handoff",
+  "repository": "https://github.com/jgfjvc9-tech/context-handoff",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "handoff",
+    "context",
+    "memory",
+    "summary"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Context Handoff",
+    "shortDescription": "Create handoff summaries for long Codex sessions",
+    "longDescription": "Context Handoff helps long-running Codex sessions continue cleanly in a new thread by generating compact, structured handoff summaries and ready-to-send starter prompts.",
+    "developerName": "jgfjvc9-tech",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/jgfjvc9-tech/context-handoff",
+    "privacyPolicyURL": "https://github.com/jgfjvc9-tech/context-handoff",
+    "termsOfServiceURL": "https://github.com/jgfjvc9-tech/context-handoff",
+    "defaultPrompt": [
+      "Create a handoff summary for this session",
+      "Prepare a starter prompt for a new Codex thread",
+      "Compress this project context for continuation"
+    ],
+    "brandColor": "#2563EB"
+  }
+}
